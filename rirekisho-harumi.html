@@ -62,20 +62,37 @@
     padding: 3px 5px;
     vertical-align: middle;
   }
-  .photo-cell {
+  .header-grid {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 8px;
+  }
+  .info-cell {
+    width: calc(100% - 36mm);
+    padding: 0;
+    vertical-align: top;
+  }
+  .photo-wrapper-cell {
+    width: 36mm;
+    text-align: center;
+    vertical-align: middle;
+    padding: 3mm;
+    background: #fff;
+  }
+  .photo-box {
     width: 30mm;
     height: 40mm;
-    text-align: center;
-    padding: 0;
-    background: #fdfdfd;
-    font-size: 8pt;
-    color: #555;
+    margin: 0 auto;
+    border: 1px solid #999;
+    overflow: hidden;
+    background: #f5f5f5;
   }
-  .photo-cell img {
+  .photo-box img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center top;
+    object-position: center 20%;
+    filter: contrast(1.06) brightness(1.03);
     display: block;
   }
   .history-tbl th {
@@ -124,37 +141,39 @@
     <div class="date-text">2026年 12月 18日 現在</div>
   </div>
 
-  <table>
+  <table class="header-grid">
     <tr>
-      <td style="width: 76%; padding: 0;">
+      <td class="info-cell">
         <table style="border: none; margin: 0; width: 100%;">
           <tr>
-            <td style="border: none; border-bottom: 1px solid #000; width: 16%; background: #f2f2f2; font-size: 8pt;">ふりがな</td>
-            <td style="border: none; border-bottom: 1px solid #000; font-size: 8.5pt;">イチムラ マルシア ハルミ</td>
+            <td style="border: none; border-bottom: 1px solid #000; width: 18%; background: #f2f2f2; font-size: 8pt; padding: 6px;">ふりがな</td>
+            <td style="border: none; border-bottom: 1px solid #000; font-size: 8.5pt; padding: 6px;">イチムラ マルシア ハルミ</td>
           </tr>
           <tr>
-            <td style="border: none; border-bottom: 1px solid #000; background: #f2f2f2; font-size: 8.5pt;">氏 名</td>
-            <td style="border: none; border-bottom: 1px solid #000;">
-              <span style="font-size: 12pt; font-weight: bold;">ICHIMURA MARCIA HARUMI</span>
+            <td style="border: none; border-bottom: 1px solid #000; background: #f2f2f2; font-size: 8.5pt; padding: 10px 6px;">氏 名</td>
+            <td style="border: none; border-bottom: 1px solid #000; padding: 10px 6px;">
+              <span style="font-size: 12.5pt; font-weight: bold;">ICHIMURA MARCIA HARUMI</span>
             </td>
           </tr>
           <tr>
-            <td style="border: none; border-bottom: 1px solid #000; background: #f2f2f2; font-size: 8.5pt;">生年月日</td>
-            <td style="border: none; border-bottom: 1px solid #000; font-size: 9pt;">
+            <td style="border: none; border-bottom: 1px solid #000; background: #f2f2f2; font-size: 8.5pt; padding: 8px 6px;">生年月日</td>
+            <td style="border: none; border-bottom: 1px solid #000; font-size: 9pt; padding: 8px 6px;">
               1992年 10月 23日生 （満 34歳） 女
             </td>
           </tr>
           <tr>
-            <td style="border: none; background: #f2f2f2; font-size: 8.5pt;">現住所</td>
-            <td style="border: none; font-size: 9pt;">
+            <td style="border: none; background: #f2f2f2; font-size: 8.5pt; padding: 8px 6px;">現住所</td>
+            <td style="border: none; font-size: 9pt; padding: 8px 6px; line-height: 1.5;">
               〒440-0014 愛知県豊橋市南牛川1-21-18<br>
               電話番号： 070-3544-7911
             </td>
           </tr>
         </table>
       </td>
-      <td class="photo-cell">
-        <img src="FOTO B CURRICULUM.jpg" alt="写真 (3cm×4cm)" onerror="this.parentElement.innerHTML='写真貼付<br>(30mm×40mm)'">
+      <td class="photo-wrapper-cell">
+        <div class="photo-box">
+          <img src="FOTO B CURRICULUM.jpg" alt="写真 (3cm×4cm)" onerror="this.parentElement.innerHTML='写真貼付<br>(30mm×40mm)'">
+        </div>
       </td>
     </tr>
   </table>
