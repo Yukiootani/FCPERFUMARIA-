@@ -1,8 +1,9 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" translate="no">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google" content="notranslate">
 <title>履歴書 - ICHIMURA MARCIA HARUMI</title>
 <style>
   @page {
@@ -14,23 +15,29 @@
   }
   body {
     font-family: "Hiragino Kaku Gothic ProN", "Meiryo", "MS Gothic", sans-serif;
-    font-size: 9.5pt;
-    line-height: 1.3;
+    font-size: 10pt;
+    line-height: 1.4;
     color: #000;
     background: #fff;
     margin: 0 auto;
     padding: 15px;
     max-width: 210mm;
   }
+  .a4-page {
+    min-height: 274mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
   .print-btn-bar {
     text-align: center;
-    margin-bottom: 15px;
+    margin-bottom: 14px;
   }
   .print-btn {
     background: #1e3a5f;
     color: #fff;
     border: none;
-    padding: 10px 24px;
+    padding: 10px 26px;
     font-size: 11pt;
     font-weight: bold;
     border-radius: 6px;
@@ -40,40 +47,40 @@
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
-    margin-bottom: 6px;
+    margin-bottom: 8px;
     border-bottom: 2px solid #000;
-    padding-bottom: 3px;
+    padding-bottom: 4px;
   }
   .title-area h1 {
     margin: 0;
-    font-size: 18pt;
-    letter-spacing: 5px;
+    font-size: 20pt;
+    letter-spacing: 6px;
   }
   .date-text {
-    font-size: 9pt;
+    font-size: 9.5pt;
   }
   table {
     width: 100%;
     border-collapse: collapse;
-    margin-bottom: 8px;
+    margin-bottom: 10px;
   }
   th, td {
     border: 1px solid #000;
-    padding: 3px 5px;
+    padding: 5px 7px;
     vertical-align: middle;
   }
   .header-grid {
     width: 100%;
     border-collapse: collapse;
-    margin-bottom: 8px;
+    margin-bottom: 10px;
   }
   .info-cell {
-    width: calc(100% - 36mm);
+    width: calc(100% - 38mm);
     padding: 0;
     vertical-align: top;
   }
   .photo-wrapper-cell {
-    width: 36mm;
+    width: 38mm;
     text-align: center;
     vertical-align: middle;
     padding: 3mm;
@@ -83,7 +90,7 @@
     width: 30mm;
     height: 40mm;
     margin: 0 auto;
-    border: 1px solid #999;
+    border: 1px solid #777;
     overflow: hidden;
     background: #f5f5f5;
   }
@@ -96,28 +103,45 @@
     display: block;
   }
   .history-tbl th {
-    background-color: #f2f2f2;
+    background-color: #f0f2f5;
     text-align: center;
-    font-size: 8.5pt;
-    padding: 3px;
+    font-size: 9pt;
+    padding: 5px;
   }
   .history-tbl td {
-    height: 22px;
-    font-size: 9pt;
+    height: 28px;
+    font-size: 9.5pt;
   }
-  .col-year { width: 48px; text-align: center; }
-  .col-month { width: 32px; text-align: center; }
-  .center-title { text-align: center; font-weight: bold; background: #fafafa; }
-  .right-align { text-align: right; }
-  .box-title {
-    background: #f2f2f2;
+  .col-year { width: 54px; text-align: center; }
+  .col-month { width: 38px; text-align: center; }
+  .center-title {
+    text-align: center;
     font-weight: bold;
-    font-size: 8.5pt;
+    background: #fafafa;
+    letter-spacing: 3px;
+  }
+  .right-align { text-align: right; padding-right: 12px; }
+  .box-title {
+    background: #f0f2f5;
+    font-weight: bold;
+    font-size: 9.5pt;
+    padding: 5px 8px;
   }
   .box-content {
-    font-size: 8.5pt;
-    line-height: 1.45;
-    padding: 6px;
+    font-size: 9.2pt;
+    line-height: 1.6;
+    padding: 10px 10px;
+    vertical-align: top;
+  }
+  .meta-tbl td {
+    font-size: 9pt;
+    padding: 6px 8px;
+    text-align: center;
+  }
+  .meta-label {
+    background: #f0f2f5;
+    font-weight: bold;
+    width: 14%;
   }
 
   @media print {
@@ -126,6 +150,9 @@
     }
     body {
       padding: 0;
+    }
+    .a4-page {
+      min-height: 274mm;
     }
   }
 </style>
@@ -136,148 +163,180 @@
     <button class="print-btn" onclick="window.print()">📥 PDFとして保存・印刷 (Salvar como PDF)</button>
   </div>
 
-  <div class="title-area">
-    <h1>履 歴 書</h1>
-    <div class="date-text">2026年 12月 18日 現在</div>
+  <div class="a4-page">
+    <div>
+      <div class="title-area">
+        <h1>履 歴 書</h1>
+        <div class="date-text">2026年 12月 18日 現在</div>
+      </div>
+
+      <!-- 基本情報 + 写真 -->
+      <table class="header-grid">
+        <tr>
+          <td class="info-cell">
+            <table style="border: none; margin: 0; width: 100%;">
+              <tr>
+                <td style="border: none; border-bottom: 1px solid #000; width: 18%; background: #f0f2f5; font-size: 8.5pt; padding: 6px;">ふりがな</td>
+                <td style="border: none; border-bottom: 1px solid #000; font-size: 9pt; padding: 6px;">イチムラ マルシア ハルミ</td>
+              </tr>
+              <tr>
+                <td style="border: none; border-bottom: 1px solid #000; background: #f0f2f5; font-size: 9pt; padding: 11px 6px;">氏 名</td>
+                <td style="border: none; border-bottom: 1px solid #000; padding: 11px 6px;">
+                  <span style="font-size: 13pt; font-weight: bold;">ICHIMURA MARCIA HARUMI</span>
+                </td>
+              </tr>
+              <tr>
+                <td style="border: none; border-bottom: 1px solid #000; background: #f0f2f5; font-size: 8.5pt; padding: 9px 6px;">生年月日</td>
+                <td style="border: none; border-bottom: 1px solid #000; font-size: 9.5pt; padding: 9px 6px;">
+                  1992年 10月 23日生 （満 34歳） 女
+                </td>
+              </tr>
+              <tr>
+                <td style="border: none; background: #f0f2f5; font-size: 8.5pt; padding: 9px 6px;">現住所</td>
+                <td style="border: none; font-size: 9.5pt; padding: 9px 6px; line-height: 1.55;">
+                  〒440-0014 愛知県豊橋市南牛川1-21-18<br>
+                  電話番号： 070-3544-7911
+                </td>
+              </tr>
+            </table>
+          </td>
+          <td class="photo-wrapper-cell">
+            <div class="photo-box">
+              <img src="FOTO B CURRICULUM.jpg" alt="写真 (3cm×4cm)" onerror="this.parentElement.innerHTML='写真貼付<br>(30mm×40mm)'">
+            </div>
+          </td>
+        </tr>
+      </table>
+
+      <!-- 学歴・職歴 -->
+      <table class="history-tbl">
+        <thead>
+          <tr>
+            <th class="col-year">年</th>
+            <th class="col-month">月</th>
+            <th>学 歴 ・ 職 歴</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="col-year"></td>
+            <td class="col-month"></td>
+            <td class="center-title">学 歴</td>
+          </tr>
+          <tr>
+            <td class="col-year"></td>
+            <td class="col-month"></td>
+            <td>高等学校 卒業（修了）</td>
+          </tr>
+          <tr>
+            <td class="col-year"></td>
+            <td class="col-month"></td>
+            <td class="center-title">職 歴</td>
+          </tr>
+          <tr>
+            <td class="col-year">2009</td>
+            <td class="col-month"></td>
+            <td>株式会社 香月堂（豊川市） 入社（洋菓子・ケーキ製造ライン、検査・梱包）</td>
+          </tr>
+          <tr>
+            <td class="col-year">2013</td>
+            <td class="col-month"></td>
+            <td>一身上の都合により退職</td>
+          </tr>
+          <tr>
+            <td class="col-year">2014</td>
+            <td class="col-month">1</td>
+            <td>株式会社 巴樹脂（DNPグループ） 入社（製造・品質関連業務）</td>
+          </tr>
+          <tr>
+            <td class="col-year">2026</td>
+            <td class="col-month">4</td>
+            <td>契約期間満了により退職</td>
+          </tr>
+          <tr>
+            <td class="col-year"></td>
+            <td class="col-month"></td>
+            <td class="right-align">以上</td>
+          </tr>
+          <tr><td class="col-year"></td><td class="col-month"></td><td></td></tr>
+          <tr><td class="col-year"></td><td class="col-month"></td><td></td></tr>
+          <tr><td class="col-year"></td><td class="col-month"></td><td></td></tr>
+          <tr><td class="col-year"></td><td class="col-month"></td><td></td></tr>
+        </tbody>
+      </table>
+
+      <!-- 免許・資格 -->
+      <table class="history-tbl">
+        <thead>
+          <tr>
+            <th class="col-year">年</th>
+            <th class="col-month">月</th>
+            <th>免 許 ・ 資 格</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="col-year"></td>
+            <td class="col-month"></td>
+            <td>普通自動車第一種運転免許（AT限定） 取得</td>
+          </tr>
+          <tr>
+            <td class="col-year"></td>
+            <td class="col-month"></td>
+            <td>日本語能力：日常会話・業務コミュニケーション可能（約70%）、読み書き（ひらがな・カタカナ）</td>
+          </tr>
+          <tr>
+            <td class="col-year"></td>
+            <td class="col-month"></td>
+            <td>ポルトガル語（ネイティブ）</td>
+          </tr>
+          <tr><td class="col-year"></td><td class="col-month"></td><td></td></tr>
+          <tr><td class="col-year"></td><td class="col-month"></td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <!-- 志望動機 & 自己PR -->
+      <table>
+        <tr>
+          <td class="box-title">志望の動機・自己PR・特技など</td>
+        </tr>
+        <tr>
+          <td class="box-content" style="height: 145px;">
+            これまで食品製造工場（株式会社 香月堂）での洋菓子製造ライン・検査・梱包業務に約4年間、さらに株式会社 巴樹脂（DNPグループ）にて約12年間にわたり長期勤務してまいりました。<br>
+            長年の製造現場での経験を活かし、細かな品質チェックや正確かつ丁寧な作業、衛生管理（5S）の徹底、周囲と協力しながらのチームワークを得意としております。<br>
+            一つの職場で長く真面目に働き続ける責任感と定着力が私の強みです。これまでの経験を活かし、即戦力として貴社に長く安定して貢献したく志望いたしました。
+          </td>
+        </tr>
+      </table>
+
+      <!-- 通勤・配偶者・健康状態 -->
+      <table class="meta-tbl">
+        <tr>
+          <td class="meta-label">通勤方法</td>
+          <td style="width: 22%;">マイカー通勤可能（AT）</td>
+          <td class="meta-label">配偶者</td>
+          <td style="width: 14%;">有</td>
+          <td class="meta-label">健康状態</td>
+          <td style="width: 22%;">良好</td>
+        </tr>
+      </table>
+
+      <!-- 本人希望記入欄 -->
+      <table style="margin-bottom: 0;">
+        <tr>
+          <td class="box-title">本人希望記入欄（特に給料・職種・勤務時間・勤務地・その他についての希望などがあれば記入）</td>
+        </tr>
+        <tr>
+          <td class="box-content" style="height: 85px;">
+            貴社の規定に従います。<br>
+            （通勤には普通自動車を使用予定です。勤務開始日・シフト等の詳細につきましては、面接時にご相談させていただけますと幸いです。）
+          </td>
+        </tr>
+      </table>
+    </div>
   </div>
-
-  <table class="header-grid">
-    <tr>
-      <td class="info-cell">
-        <table style="border: none; margin: 0; width: 100%;">
-          <tr>
-            <td style="border: none; border-bottom: 1px solid #000; width: 18%; background: #f2f2f2; font-size: 8pt; padding: 6px;">ふりがな</td>
-            <td style="border: none; border-bottom: 1px solid #000; font-size: 8.5pt; padding: 6px;">イチムラ マルシア ハルミ</td>
-          </tr>
-          <tr>
-            <td style="border: none; border-bottom: 1px solid #000; background: #f2f2f2; font-size: 8.5pt; padding: 10px 6px;">氏 名</td>
-            <td style="border: none; border-bottom: 1px solid #000; padding: 10px 6px;">
-              <span style="font-size: 12.5pt; font-weight: bold;">ICHIMURA MARCIA HARUMI</span>
-            </td>
-          </tr>
-          <tr>
-            <td style="border: none; border-bottom: 1px solid #000; background: #f2f2f2; font-size: 8.5pt; padding: 8px 6px;">生年月日</td>
-            <td style="border: none; border-bottom: 1px solid #000; font-size: 9pt; padding: 8px 6px;">
-              1992年 10月 23日生 （満 34歳） 女
-            </td>
-          </tr>
-          <tr>
-            <td style="border: none; background: #f2f2f2; font-size: 8.5pt; padding: 8px 6px;">現住所</td>
-            <td style="border: none; font-size: 9pt; padding: 8px 6px; line-height: 1.5;">
-              〒440-0014 愛知県豊橋市南牛川1-21-18<br>
-              電話番号： 070-3544-7911
-            </td>
-          </tr>
-        </table>
-      </td>
-      <td class="photo-wrapper-cell">
-        <div class="photo-box">
-          <img src="FOTO B CURRICULUM.jpg" alt="写真 (3cm×4cm)" onerror="this.parentElement.innerHTML='写真貼付<br>(30mm×40mm)'">
-        </div>
-      </td>
-    </tr>
-  </table>
-
-  <!-- 学歴・職歴 -->
-  <table class="history-tbl">
-    <thead>
-      <tr>
-        <th class="col-year">年</th>
-        <th class="col-month">月</th>
-        <th>学 歴 ・ 職 歴</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td class="col-year"></td>
-        <td class="col-month"></td>
-        <td class="center-title">学 歴</td>
-      </tr>
-      <tr>
-        <td class="col-year"></td>
-        <td class="col-month"></td>
-        <td>高等学校 卒業（修了）</td>
-      </tr>
-      <tr>
-        <td class="col-year"></td>
-        <td class="col-month"></td>
-        <td class="center-title">職 歴</td>
-      </tr>
-      <tr>
-        <td class="col-year">2009</td>
-        <td class="col-month"></td>
-        <td>株式会社 香月堂（豊川市） 入社（洋菓子・ケーキ製造ライン、検査・梱包）</td>
-      </tr>
-      <tr>
-        <td class="col-year">2013</td>
-        <td class="col-month"></td>
-        <td>一身上の都合により退職</td>
-      </tr>
-      <tr>
-        <td class="col-year">2014</td>
-        <td class="col-month">1</td>
-        <td>株式会社 巴樹脂（DNPグループ） 入社（製造・品質関連業務）</td>
-      </tr>
-      <tr>
-        <td class="col-year">2026</td>
-        <td class="col-month">4</td>
-        <td>契約期間満了により退職</td>
-      </tr>
-      <tr>
-        <td class="col-year"></td>
-        <td class="col-month"></td>
-        <td class="right-align">以上</td>
-      </tr>
-      <tr><td class="col-year"></td><td class="col-month"></td><td></td></tr>
-      <tr><td class="col-year"></td><td class="col-month"></td><td></td></tr>
-    </tbody>
-  </table>
-
-  <!-- 免許・資格 -->
-  <table class="history-tbl">
-    <thead>
-      <tr>
-        <th class="col-year">年</th>
-        <th class="col-month">月</th>
-        <th>免 許 ・ 資 格</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td class="col-year"></td>
-        <td class="col-month"></td>
-        <td>普通自動車第一種運転免許（AT限定） 取得</td>
-      </tr>
-      <tr>
-        <td class="col-year"></td>
-        <td class="col-month"></td>
-        <td>日本語能力：日常会話・業務コミュニケーション可能（約70%）、読み書き（ひらがな・カタカナ）</td>
-      </tr>
-      <tr>
-        <td class="col-year"></td>
-        <td class="col-month"></td>
-        <td>ポルトガル語（ネイティブ）</td>
-      </tr>
-    </tbody>
-  </table>
-
-  <!-- 志望動機 & 本人希望記入欄 -->
-  <table>
-    <tr>
-      <td class="box-title" style="width: 50%;">志望の動機・自己PR</td>
-      <td class="box-title" style="width: 50%;">本人希望記入欄</td>
-    </tr>
-    <tr>
-      <td class="box-content" style="vertical-align: top; height: 115px;">
-        これまで食品製造工場（株式会社 香月堂）でのライン作業・検査・梱包業務に約4年間、さらに株式会社 巴樹脂（DNPグループ）にて約12年間にわたり長期勤務してまいりました。<br>
-        長年の製造現場での経験を活かし、細かな品質チェックや正確かつ丁寧な作業、周囲と協力しながらのチームワークを得意としております。責任感を持って長く安定して働ける環境で、これまでの経験を活かし即戦力として貴社に貢献したく志望いたしました。
-      </td>
-      <td class="box-content" style="vertical-align: top; height: 115px;">
-        貴社の規定に従います。<br>
-        （通勤には普通自動車を使用予定です。勤務開始日・シフト等の詳細につきましては、面接時にご相談させていただけますと幸いです。）
-      </td>
-    </tr>
-  </table>
 
   <script>
     window.addEventListener('load', function() {
